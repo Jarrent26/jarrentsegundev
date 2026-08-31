@@ -1,2 +1,0 @@
-# jarrentsegundev
-Portfolio

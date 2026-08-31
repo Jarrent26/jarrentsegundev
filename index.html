@@ -1,708 +1,312 @@
-<!DOCTYPE HTML>
-<html>
-
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<title>Jarrent Segun Porfolio</title>
+<title>Jarrent Segun — Full-Stack Web Developer</title>
+<meta name="description" content="Jarrent Segun, full-stack web developer based in Tagum City, Philippines. WordPress, Laravel, and front-end builds.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
-
-<link rel="stylesheet" href="css/animate.css">
-
-<link rel="stylesheet" href="css/icomoon.css">
-
-<link rel="stylesheet" href="css/bootstrap.css">
-
-<link rel="stylesheet" href="css/flexslider.css">
-
-<link rel="stylesheet" href="fonts/flaticon/font/flaticon.html">
-
-<link rel="stylesheet" href="css/owl.carousel.min.css">
-<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/style.css">
-
-<script src="./js/jquery.js"></script>
-
-<script src="./js/mailer.js"></script>
-
-<script src="./js/sweetalert.js"></script>
-
-<script src="js/modernizr-2.6.2.min.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
 </head>
 <body>
-<div id="colorlib-page">
-<div class="container-wrap">
-<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-<aside id="colorlib-aside" role="complementary" class="border js-fullheight" style="overflow: hidden">
-<div class="text-center">
-<div class="author-img" style="background-image: url(images/siga.jpg);"></div>
-<h1 id="colorlib-logo"><a href="index-2.html">Jarrent Segun</a></h1>
-<span class="position"><a href="#">Full stack Web developer</a> in Philippines</span>
-</div>
-<nav id="colorlib-main-menu" role="navigation" class="navbar">
-<div id="navbar" class="collapse">
-<ul>
-<li class="active"><a href="#" data-nav-section="home">Home</a></li>
-<li><a href="#" data-nav-section="about">About</a></li>
-<li><a href="#" data-nav-section="services">Services</a></li>
-<li><a href="#" data-nav-section="skills">Skills</a></li>
-<li><a href="#" data-nav-section="education">Education</a></li>
-<li><a href="#" data-nav-section="experience">Experience</a></li>
-<li><a href="#" data-nav-section="work">Work</a></li>
-<li><a href="#" data-nav-section="contact">Contact</a></li>
-</ul>
-</div>
-</nav>
-<div class="colorlib-footer">
-<p><small>
-Copyright &copy;<script type="9e16c74690919b6bb7fe9ceb-text/javascript">document.write(new Date().getFullYear());</script> All rights reserved
-<ul>
-<li><a href="#"><i class="icon-facebook2"></i></a></li>
-<li><a href="#"><i class="icon-twitter2"></i></a></li>
-<li><a href="#"><i class="icon-instagram"></i></a></li>
-<li><a href="#"><i class="icon-linkedin2"></i></a></li>
-</ul>
-</div>
+
+<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="index">
+  <span></span><span></span><span></span>
+</button>
+
+<div class="page-shell">
+
+<aside id="index" class="index-rail">
+  <div class="index-top">
+    <img class="index-photo" src="images/profile.jpg" alt="Portrait of Jarrent Segun">
+    <h1 class="index-name">Jarrent Segun</h1>
+    <p class="index-role">Full-stack web developer<br>Tagum City, Philippines</p>
+  </div>
+
+  <nav class="index-nav" aria-label="Section index">
+    <ol>
+      <li><a href="#hero" data-target="hero"><span class="idx-num">00</span> Start</a></li>
+      <li><a href="#about" data-target="about"><span class="idx-num">01</span> About</a></li>
+      <li><a href="#skills" data-target="skills"><span class="idx-num">02</span> Stack</a></li>
+      <li><a href="#experience" data-target="experience"><span class="idx-num">03</span> Experience</a></li>
+      <li><a href="#work" data-target="work"><span class="idx-num">04</span> Work</a></li>
+      <li><a href="#contact" data-target="contact"><span class="idx-num">05</span> Contact</a></li>
+    </ol>
+  </nav>
+
+  <div class="index-bottom">
+    <ul class="index-social">
+      <li><a href="https://v2.onlinejobs.ph/jobseekers/info/534404" target="_blank" rel="noopener noreferrer" aria-label="Onlinejobs">OLJ</a></li>
+      <li><a href="https://www.linkedin.com/in/jarrent-segun-97b68b217/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LI</a></li>
+    </ul>
+    <p class="index-copy">&copy; <span id="year"></span> Jarrent Segun</p>
+  </div>
 </aside>
-<div id="colorlib-main">
-<section id="colorlib-hero" class="js-fullheight" data-section="home">
-<div class="flexslider js-fullheight">
-<ul class="slides">
-	<li style="background-image: url(images/img_bg_1.jpg);">
-		<div class="overlay"></div>
-			<div class="container-fluid">
-				<div class="row">
-					<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-						<div class="slider-text-inner js-fullheight">
-							<div class="desc">
-								<h1 style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);">Hi! <br>I'm Jarrent</h1>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-	</li>
-	<li class="bg-home" style="background-image: url(images/bg-home.jpg);">
-		<div class="overlay"></div>
-			<div class="container-fluid">
-				<div class="row bg-home">
-					<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-						<div class="slider-text-inner">
-						<div class="desc">
-							<h1 style="text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);">I am <br>a Full stack Web Developer</h1>
-						</div>
-						</div>
-					</div>
-				</div>
-			</div>
-	</li>
-</ul>
+
+<main class="sheet">
+
+  <section id="hero" class="section hero" data-index="00">
+    <p class="hero-status"><span class="dot"></span> Available for freelance &amp; contract work</p>
+    <h2 class="hero-line">I build the parts of the internet<br>that businesses actually run on.</h2>
+    <p class="hero-sub">Full-stack developer working across WordPress, Laravel, and hand-built front ends — based in Tagum City, Davao del Norte, Philippines.</p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">See the work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section" data-index="01">
+    <header class="section-head">
+      <span class="section-num">01</span>
+      <h2>About</h2>
+    </header>
+ <div class="section-body about-body">
+  <p class="lede">
+    I'm Jarrent — a full-stack web developer with 6+ years of professional experience. 
+    I build and maintain websites, web applications, APIs, and conversion-focused landing pages.
+  </p>
+
+  <p>
+    I work with PHP, Laravel, WordPress, JavaScript, HTML, CSS, React, and jQuery. 
+    My experience includes developing REST APIs, building and maintaining Laravel applications, 
+    customizing WordPress themes and plugins, creating landing pages with Elementor, 
+    and troubleshooting website, security, and performance issues.
+  </p>
+
+  <p>
+    Most of my recent work focuses on WordPress development, Laravel APIs, 
+    and conversion-focused landing pages. I enjoy solving technical problems, 
+    improving existing websites, and turning ideas into reliable, user-friendly digital experiences.
+  </p>
+
+  <p>
+    Off the clock, I'm usually at the internet café playing games with friends 
+    or on the court shooting hoops.
+  </p>
+
+  <dl class="stat-row">
+    <div>
+      <dt>20+</dt>
+      <dd>projects shipped</dd>
+    </div>
+    <div>
+      <dt>5+</dt>
+      <dd>long-term clients</dd>
+    </div>
+    <div>
+      <dt>6+</dt>
+      <dd>years in the field</dd>
+    </div>
+  </dl>
 </div>
+  </section>
+
+ <section id="skills" class="section" data-index="02">
+  <header class="section-head">
+    <span class="section-num">02</span>
+    <h2>Stack</h2>
+  </header>
+
+  <div class="section-body">
+    <p class="lede">
+      Tools and technologies I use to build, integrate, and maintain modern web applications.
+    </p>
+
+    <div class="stack-grid">
+
+      <div class="stack-group">
+        <h3>Daily driver</h3>
+        <ul class="tag-list tag-core">
+          <li>PHP / Laravel</li>
+          <li>WordPress</li>
+          <li>HTML5</li>
+          <li>jQuery</li>
+          <li>Bootstrap</li>
+          <li>AJAX</li>
+        </ul>
+      </div>
+
+      <div class="stack-group">
+        <h3>Working knowledge</h3>
+        <ul class="tag-list tag-working">
+          <li>JavaScript</li>
+          <li>CSS3</li>
+          <li>React</li>
+          <li>SQL</li>
+          <li>Tailwind CSS</li>
+          <li>Photoshop</li>
+        </ul>
+      </div>
+
+      <div class="stack-group">
+        <h3>AI & Automation</h3>
+        <ul class="tag-list tag-working">
+          <li>AI-assisted Development</li>
+          <li>AI API Integration</li>
+          <li>Prompt Engineering</li>
+          <li>AI Automation</li>
+        </ul>
+      </div>
+
+      <div class="stack-group">
+        <h3>Familiar</h3>
+        <ul class="tag-list tag-familiar">
+          <li>Maropost</li>
+          <li>ClickBank</li>
+          <li>Swagger</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="edu-plate">
+      <span class="edu-label">Foundation</span>
+      <p>
+        <strong>Computer Hardware Servicing</strong>
+        — Tagum City Trade School, S.Y. 2012–2014
+      </p>
+    </div>
+  </div>
 </section>
-<section class="colorlib-about" data-section="about">
-<div class="colorlib-narrow-content">
-<div class="row">
-<div class="col-md-12">
-<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-<div class="col-md-12">
-<div class="about-desc">
-<span class="heading-meta">About Us</span>
-<h2 class="colorlib-heading">Who Am I?</h2>
-<p><strong>Hi I'm Jarrent Segun</strong> a full stack web developer based in Tagum City.</p>
-<p>I enjoy taking complex problems and turning them into simple and beautiful interface. I also love the logic and structure of coding and always strive to write elegant and efficient code whenever  it be HTML,  Css, Php, React , Javascript or jquery.</p>
-<p>When I'm not coding or pushing pixels, you'll find me in the internet cafe playing games together with my friends or on the court shooting some hoops</p>
-</div>
-</div>
-</div>
-<div class="row">
-<div class="col-md-3 animate-box" data-animate-effect="fadeInLeft">
-<div class="services color-1">
-<span class="icon2"><i class="icon-bulb"></i></span>
-<h3>Graphic Design</h3>
-</div>
-</div>
-<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
-<div class="services color-2">
-<span class="icon2"><i class="icon-globe-outline"></i></span>
-<h3>Web Design</h3>
-</div>
-</div>
-<div class="col-md-3 animate-box" data-animate-effect="fadeInTop">
-<div class="services color-3">
-<span class="icon2"><i class="icon-data"></i></span>
-<h3> Software</h3>
-</div>
-</div>
-<div class="col-md-3 animate-box" data-animate-effect="fadeInBottom">
-<div class="services color-4">
-<span class="icon2"><i class="icon-phone3"></i></span>
-<h3>Application</h3>
-</div>
-</div>
-</div>
-<div class="row">
-<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-<div class="hire">
-<h2>I am happy to know you <br>that 20+ projects done sucessfully!</h2>
-<a href="#" class="btn-hire">Hire me</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="colorlib-services" data-section="services">
-<div class="colorlib-narrow-content">
-<div class="row">
-<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-<span class="heading-meta">What I do?</span>
-<h2 class="colorlib-heading">Here are some of my expertise</h2>
-</div>
-</div>
-<div class="row row-pt-md">
-<div class="col-md-4 text-center animate-box">
-<div class="services color-1">
-<span class="icon">
-<i class="icon-bulb"></i>
-</span>
-<div class="desc">
-<h3>DESKTOP SOFTWARE DEVELOPMENT</h3>
-<p>I develop Desktop software and enhance by building a system and doing great your desire.
-</p>
-</div>
-</div>
-</div>
 
+  <section id="experience" class="section" data-index="03">
+    <header class="section-head">
+      <span class="section-num">03</span>
+      <h2>Experience</h2>
+    </header>
+    <div class="section-body">
+      <ol class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-date">2023 — Present</div>
+          <div class="timeline-content">
+            <h3>Full-Stack Web Developer, Exercises For Injuries</h3>
+            <p>Developing and customizing WordPress themes with HTML, CSS, JavaScript, and PHP. Installing and configuring plugins, troubleshooting site and theme issues, and keeping WordPress core, themes, and plugins updated for security and performance.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">Sep 2022 — Nov 2024</div>
+          <div class="timeline-content">
+            <h3>Back-End Developer, CRESCODE</h3>
+            <p>Built JSON APIs for social media posts and tested them thoroughly with Swagger. Developed and maintained web applications on Laravel, implemented auth with Passport and Sanctum, and handled debugging and security hardening.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">Mar 2021 — Apr 2022</div>
+          <div class="timeline-content">
+            <h3>Full-Stack Web Developer, The SEO Queen</h3>
+            <p>Built landing pages designed to attract visitors and drive conversions, applying SEO principles to improve visibility. Worked closely with clients to understand their branding and translate it into working pages.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-date">May 2020 — Nov 2021</div>
+          <div class="timeline-content">
+            <h3>Jr. Web Developer, Akilek Consulting</h3>
+            <p>Developed landing pages for consulting services using WordPress and Elementor, improving user experience and conversion rates in collaboration with clients.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-<div class="col-md-4 text-center animate-box">
-<div class="services color-5">
-<span class="icon">
-<i class="icon-data"></i>
-</span>
-<div class="desc">
-<h3>WEB SOFTWARE DEVELOPMENT</h3>
-<p>Software Application from scratch of any kind of development whenever you want.</p>
-</div>
-</div>
-</div>
-<div class="col-md-4 text-center animate-box">
-<div class="services color-6">
-<span class="icon">
-<i class="icon-phone3"></i>
-</span>
-<div class="desc">
-<h3>Application</h3>
-<p>I am here to fill your mobile phones with apps & a friendly User Interface platform and connect you to a real word Ideas.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<div id="colorlib-counter" class="colorlib-counters" style="background-image: url(images/cover_bg_1.jpg);" data-stellar-background-ratio="0.5">
-<div class="overlay"></div>
-<div class="colorlib-narrow-content">
-<div class="row">
-</div>
-<div class="row">
-<div class="col-md-3 text-center animate-box">
-<span class="colorlib-counter js-counter" data-from="0" data-to="309" data-speed="5000" data-refresh-interval="50"></span>
-<span class="colorlib-counter-label">Cups of coffee</span>
-</div>
-<div class="col-md-3 text-center animate-box">
-<span class="colorlib-counter js-counter" data-from="0" data-to="20" data-speed="5000" data-refresh-interval="50"></span>
-<span class="colorlib-counter-label">Projects</span>
-</div>
-<div class="col-md-3 text-center animate-box">
-<span class="colorlib-counter js-counter" data-from="0" data-to="05" data-speed="5000" data-refresh-interval="50"></span>
-<span class="colorlib-counter-label">Clients</span>
-</div>
-<div class="col-md-3 text-center animate-box">
-<span class="colorlib-counter js-counter" data-from="0" data-to="2" data-speed="5000" data-refresh-interval="50"></span>
-<span class="colorlib-counter-label">Partners</span>
-</div>
-</div>
-</div>
-</div>
-<section class="colorlib-skills" data-section="skills">
-<div class="colorlib-narrow-content">
-<div class="row">
-<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-<span class="heading-meta">My Specialty</span>
-<h2 class="colorlib-heading animate-box">My Skills</h2>
-</div>
-</div>
-<div class="row">
-<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-<p>I prefer to work with this tools in deveoping ideas.</p>
-</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-		<div class="progress-wrap">
-			<h3>Photoshop</h3>
-				<div class="progress">
-					<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-					<span>50%</span>
-					</div>
-			</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>jQuery</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-				<span>80%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>Javascript</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-				<span>50%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-		<div class="progress-wrap">
-			<h3>HTML5</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-				<span>80%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>CSS3</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-				<span>60%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-		<div class="progress-wrap">
-			<h3>WordPress</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-				<span>70%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>React</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:45%">
-				<span>50%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>Maropost</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:45%">
-				<span>45%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>ClickBank</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:45%">
-				<span>45%</span>
-				</div>
-		</div>
-		</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-		<div class="progress-wrap">
-			<h3>Bootstrap</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-				<span>80%</span>
-				</div>
-		</div>
-		</div>
-	</div>	
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	<div class="progress-wrap">
-		<h3>PHP</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-				<span>60%</span>
-				</div>
-		</div>
-	</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	<div class="progress-wrap">
-		<h3>PHP laravel</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-				<span>80%</span>
-				</div>
-		</div>
-	</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	<div class="progress-wrap">
-		<h3>SQL</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:50%">
-				<span>50%</span>
-				</div>
-		</div>
-	</div>
-	</div>
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	<div class="progress-wrap">
-		<h3>AJAX</h3>
-			<div class="progress">
-				<div class="progress-bar color-1" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-				<span>70%</span>
-				</div>
-		</div>
-	</div>
-	
-	</div>
-</div>
-</div>
-</section>
-	<section class="colorlib-education" data-section="education">
-		<div class="colorlib-narrow-content">
-		<div class="row">
-			<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-				<span class="heading-meta">Education</span>
-			<h2 class="colorlib-heading animate-box">Education</h2>
-			</div>
-		</div>
-			<div class="row">
-				<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-					<div class="fancy-collapse-panel">
-						<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-							<div class="panel panel-default">
-							<div class="panel-heading" role="tab" id="headingOne">
-								<h4 class="panel-title">
-									<a data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Computer Hardeware Servicing
-									</a>
-								</h4>
-							</div>
-							<div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
-								<div class="panel-body" style="line-height: 1;">
-									<div class="row">
-										<div class="col-md-8">
-											<p><b>College School</b></p>
-											<p>Tagum City Trade School</p>
-										</div>
-										<div class="col-md-4">
-											<br>
-											<br>
-											<p>S.Y 2012-2014</p>
-										</div>
-									</div>
-						
-								</div>
-							</div>
-						</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<section class="colorlib-experience" data-section="experience">
-		<div class="colorlib-narrow-content">
-		<div class="row">
-			<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-				<span class="heading-meta">Experience</span>
-				<h2 class="colorlib-heading animate-box">Work Experience</h2>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-md-12">
-				<div class="timeline-centered">
+  <section id="work" class="section" data-index="04">
+    <header class="section-head">
+      <span class="section-num">04</span>
+      <h2>Work</h2>
+    </header>
+    <div class="section-body">
+      <p class="lede">Live sites I've built or maintained. Click through to see them running.</p>
 
-				<article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					<div class="timeline-entry-inner">
-						<div class="timeline-icon color-2">
-							<i class="icon-pen2"></i>
-						</div>
-						<div class="timeline-label">
-							<h2><a href="#">Full stack Web Developer At Exercisesforinjuries (EFI)</a> <span>2023 - Present</span></h2>
-							<p>In this role, responsibilities include developing and customizing WordPress themes using HTML, CSS, JavaScript, and PHP, installing and configuring plugins to enhance website functionality, troubleshooting issues with websites, plugins, and themes, and maintaining security and performance through regular updates of the WordPress core, themes, and plugins.
-							</p>
-						</div>
-					</div>
-				</article>
+      <div class="work-grid">
+        <a class="work-plate" href="https://www.lifelongwellness.org/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-lifelongwellness.png" alt="Lifelong Wellness website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">01</span>
+            <h3>Lifelong Wellness</h3>
+            <p>lifelongwellness.org</p>
+          </div>
+        </a>
+        <a class="work-plate" href="https://oliviadiet.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-olivia.png" alt="Olivia Diet website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">02</span>
+            <h3>Olivia Diet</h3>
+            <p>oliviadiet.com</p>
+          </div>
+        </a>
+        <a class="work-plate" href="https://simplenursing.ph/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-simplenurse.png" alt="Simple Nursing PH website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">03</span>
+            <h3>Simple Nursing PH</h3>
+            <p>simplenursing.ph</p>
+          </div>
+        </a>
+        <a class="work-plate" href="https://www.seoqueen.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-seoqueen.png" alt="The SEO Queen website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">04</span>
+            <h3>The SEO Queen</h3>
+            <p>seoqueen.com</p>
+          </div>
+        </a>
+        <a class="work-plate" href="https://exercisesforinjuries.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-efi.png" alt="Exercises For Injuries website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">05</span>
+            <h3>Exercises For Injuries</h3>
+            <p>exercisesforinjuries.com</p>
+          </div>
+        </a>
+        <a class="work-plate" href="https://healingthroughmovement.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/proj-htm.png" alt="Healing Through Movement website preview" loading="lazy">
+          <div class="work-info">
+            <span class="work-plate-num">06</span>
+            <h3>Healing Through Movement</h3>
+            <p>healingthroughmovement.com</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
 
-				<article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
-					<div class="timeline-entry-inner">
-						<div class="timeline-icon color-1">
-							<i class="icon-pen2"></i>
-						</div>
-						<div class="timeline-label">
-							<h2><a href="#">Full stack Web Developer At The SEO Queen</a> <span>March 2021- April 2022</span></h2>
-							<p>My role on this company focus on creating engaging landing pages that attract visitors and drive conversions. There is a strong emphasis on applying SEO principles to improve visibility and enhance user experience. Collaboration with clients is key, ensuring a deep understanding of their branding needs to develop unique solutions that resonate with their target audience.
-							</p>
-						</div>
-					</div>
-				</article>
-				<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					<div class="timeline-entry-inner">
-						<div class="timeline-icon color-2">
-							<i class="icon-pen2"></i>
-						</div>
-						<div class="timeline-label">
-							<h2><a href="#">Jr Web developer in Akilek consulting </a> <span>May 2020 - Nov 2021</span></h2>
-							<p>In this role, developed engaging landing pages for consulting services using WordPress and Elementor, enhancing user experience and conversion rates, while collaborating with clients to design and implement customized solutions that align with their branding and marketing objectives. 
-						</div>
-					</div>
-				</article>
-					<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-					<div class="timeline-entry-inner">
-						<div class="timeline-icon color-1">
-							<i class="icon-pen2"></i>
-						</div>
-						<div class="timeline-label">
-							<h2><a href="#">Back end developer in CRESCODE </a> <span>Sept 2022 - Nov 2024</span></h2>
-							<p>I specialize in creating JSON APIs for social media posts and leverage Swagger for thorough testing. My expertise lies in developing and maintaining web applications using the Laravel PHP framework. I implement and manage authentication and authorization mechanisms with Laravel's built-in features or popular packages like Laravel Passport and Laravel Sanctum. Additionally, I am skilled in troubleshooting and debugging issues, identifying and addressing security vulnerabilities, and ensuring the overall stability of web applications.
-						</div>
-					</div>
-				</article>
-			
-				<article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-				<div class="timeline-entry-inner">
-				<div class="timeline-icon color-none">
-				</div>
-				</div>
-				</article>
-				</div>
-			</div>
-		</div>
-	</div>
-	</section>
-<section class="colorlib-work" data-section="work">
-<div class="colorlib-narrow-content">
-<div class="row">
-<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-<span class="heading-meta">My Work</span>
-<h2 class="colorlib-heading animate-box">Recent Work</h2>
-</div>
-</div>
-<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-<div class="col-md-12">
-<p class="work-menu"><span><a href="#" class="active">Graphic Design</a></span> <span><a href="#">Web Design</a></span> <span><a href="#">Software</a></span> <span><a href="#">Apps</a></span></p>
-</div>
-</div>
-	<div class="row">
+  <section id="contact" class="section" data-index="05">
+    <header class="section-head">
+      <span class="section-num">05</span>
+      <h2>Contact</h2>
+    </header>
+    <div class="section-body">
+      <p class="lede">Have a project in mind? The fastest way to reach me is email.</p>
 
-			<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://www.lifelongwellness.org/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/lifelongwelnness.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
+      <div class="contact-grid">
+        <a class="contact-line" href="mailto:jarrentsegun@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">jarrentsegun@gmail.com</span>
+        </a>
+        <a class="contact-line" href="tel:+639558865407">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">0955 886 5407</span>
+        </a>
+        <div class="contact-line">
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Purok Durian, Visayan Village, Tagum City, Davao del Norte, Philippines</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://oliviadiet.com/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/olivia.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
+  <footer class="sheet-footer">
+    <p>Built by Jarrent Segun. Last revised <span id="footYear"></span>.</p>
+  </footer>
 
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://simplenursing.ph/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/simplenurse.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
-
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://www.seoqueen.com/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/seoqueen.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
-
-	<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://exercisesforinjuries.com/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/efi.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
-
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-	    <a href="https://healingthroughmovement.com/" target="_blank" rel="noopener noreferrer">
-	        <div class="project" style="background-image: url(images/htm.png);">
-	            <div class="desc">
-	                <div class="con">
-	                </div>
-	            </div>
-	        </div>
-	    </a>
-	</div>
-
-
-	
-
-
-
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-			<div class="project" style="background-image: url(images/01.png);">
-				<div class="desc">
-				<div class="con">
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-			<div class="project" style="background-image: url(images/02.png);">
-				<div class="desc">
-					<div class="con">
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-			<div class="project" style="background-image: url(images/03.png);">
-				<div class="desc">
-					<div class="con">
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-			<div class="project" style="background-image: url(images/05.png);">
-				<div class="desc">
-					<div class="con">
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-			<div class="project" style="background-image: url(images/06.png);">
-				<div class="desc">
-					<div class="con">
-					</div>
-					</div>
-				</div>
-			</div>
-		</div>	
-<div class="row">
-<div class="col-md-12 animate-box">
-</div>
-</div>
-</div>
-</section>
-<section class="colorlib-contact" data-section="contact">
-<div class="colorlib-narrow-content">
-<div class="row">
-<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
- <span class="heading-meta">Get in Touch</span>
-<h2 class="colorlib-heading">Contact</h2>
-</div>
-</div>
-<div class="row">
-<div class="col-md-5">
-<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-<div class="colorlib-icon">
-<i class="icon-globe-outline"></i>
-</div>
-<div class="colorlib-text">
-<p><a href="#"><span class="__cf_email__" data-cfemail="a1c8cfc7cee1c5ceccc0c8cf8fc2cecc">jarrentsegun@gmail.com</span></a></p>
-</div>
-</div>
-<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-<div class="colorlib-icon">
-<i class="icon-map"></i>
-</div>
-<div class="colorlib-text">
-<p>Prk. Durian Visayan Village Tagum City Davao del Norte Philippines</p>
-</div>
-</div>
-<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
-<div class="colorlib-icon">
-<i class="icon-phone"></i>
-</div>
-<div class="colorlib-text">
-<p><a href="tel://">09558865407</a></p>
-</div>
-</div>
-</div>
-<div class="col-md-7 col-md-push-1">
-<div class="row">
-<div class="col-md-10 col-md-offset-1 col-md-pull-1 animate-box" data-animate-effect="fadeInRight" style="animation-delay : 1s !important;">
+</main>
 
 </div>
-</form> -->
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-</div>
-</div>
-</div>
 
-
-
-<script src="js/jquery.easing.1.3.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/bootstrap.min.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/jquery.waypoints.min.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/jquery.flexslider-min.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/owl.carousel.min.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/jquery.countTo.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script src="js/main.js" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-23581568-13" type="9e16c74690919b6bb7fe9ceb-text/javascript"></script>
-<script type="9e16c74690919b6bb7fe9ceb-text/javascript">
-
-</script>
-<script src="./cloudflare-static/rocket-loader.min.js" data-cf-settings="9e16c74690919b6bb7fe9ceb-|49" defer=""></script></body>
-
+<script src="js/script.js"></script>
+</body>
 </html>
